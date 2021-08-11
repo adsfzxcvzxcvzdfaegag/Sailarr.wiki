@@ -1,7 +1,4 @@
-# Guide
-
-## Installation Instructions for the initial installation
-
+# Installation Instructions for the initial install
 ```
 version: '2'
 
